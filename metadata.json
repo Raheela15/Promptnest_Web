@@ -1,0 +1,6 @@
+{
+  "name": "Aura & Horizon | AI Image-to-Prompt Generator",
+  "description": "Professional dark-mode AI image-to-prompt generator with Gemini Vision, style presets (Midjourney, Flux, Short), color swatch extraction, and LocalStorage history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
